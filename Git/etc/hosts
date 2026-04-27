@@ -1,0 +1,178 @@
+﻿# Copyright (c) 1993-2009 Microsoft Corp.
+#
+# This is a sample HOSTS file used by Microsoft TCP/IP for Windows.
+#
+# This file contains the mappings of IP addresses to host names. Each
+# entry should be kept on an individual line. The IP address should
+# be placed in the first column followed by the corresponding host name.
+# The IP address and the host name should be separated by at least one
+# space.
+#
+# Additionally, comments (such as these) may be inserted on individual
+# lines or following the machine name denoted by a '#' symbol.
+#
+# For example:
+#
+#      102.54.94.97     rhino.acme.com          # source server
+#       38.25.63.10     x.acme.com              # x client host
+
+# localhost name resolution is handled within DNS itself.
+#	127.0.0.1       localhost
+#	::1             localhost
+# ==============================
+# COMPLETE AI BLOCK LIST v2
+# ==============================
+
+# --- ChatGPT / OpenAI ---
+127.0.0.1 chatgpt.com
+127.0.0.1 www.chatgpt.com
+127.0.0.1 chat.openai.com
+127.0.0.1 openai.com
+127.0.0.1 www.openai.com
+127.0.0.1 api.openai.com
+127.0.0.1 auth.openai.com
+127.0.0.1 platform.openai.com
+127.0.0.1 cdn.oaistatic.com
+127.0.0.1 oaistatic.com
+
+# --- Google Gemini ---
+127.0.0.1 gemini.google.com
+127.0.0.1 bard.google.com
+127.0.0.1 ai.google
+127.0.0.1 labs.google
+127.0.0.1 aistudio.google.com
+127.0.0.1 makersuite.google.com
+
+# --- Microsoft Copilot ---
+127.0.0.1 copilot.microsoft.com
+127.0.0.1 www.bing.com
+127.0.0.1 bing.com
+
+# --- Claude (Anthropic) ---
+127.0.0.1 claude.ai
+127.0.0.1 www.claude.ai
+127.0.0.1 anthropic.com
+127.0.0.1 www.anthropic.com
+
+# --- DeepSeek ---
+127.0.0.1 chat.deepseek.com
+127.0.0.1 deepseek.com
+127.0.0.1 www.deepseek.com
+
+# --- Perplexity AI ---
+127.0.0.1 perplexity.ai
+127.0.0.1 www.perplexity.ai
+
+# --- Meta AI ---
+127.0.0.1 meta.ai
+127.0.0.1 www.meta.ai
+
+# --- Grok / xAI ---
+127.0.0.1 grok.com
+127.0.0.1 x.ai
+127.0.0.1 www.x.ai
+
+# --- Mistral AI ---
+127.0.0.1 mistral.ai
+127.0.0.1 chat.mistral.ai
+127.0.0.1 www.mistral.ai
+
+# --- Poe ---
+127.0.0.1 poe.com
+127.0.0.1 www.poe.com
+
+# --- Character AI ---
+127.0.0.1 character.ai
+127.0.0.1 www.character.ai
+127.0.0.1 beta.character.ai
+
+# --- Hugging Face ---
+127.0.0.1 huggingface.co
+127.0.0.1 www.huggingface.co
+
+# --- You.com ---
+127.0.0.1 you.com
+127.0.0.1 www.you.com
+
+# --- Groq ---
+127.0.0.1 groq.com
+127.0.0.1 www.groq.com
+
+# --- Cohere ---
+127.0.0.1 cohere.com
+127.0.0.1 coral.cohere.com
+
+# --- AI Writing Tools ---
+127.0.0.1 quillbot.com
+127.0.0.1 www.quillbot.com
+127.0.0.1 grammarly.com
+127.0.0.1 www.grammarly.com
+127.0.0.1 jasper.ai
+127.0.0.1 www.jasper.ai
+127.0.0.1 copy.ai
+127.0.0.1 www.copy.ai
+127.0.0.1 writesonic.com
+127.0.0.1 www.writesonic.com
+127.0.0.1 smodin.io
+127.0.0.1 www.smodin.io
+127.0.0.1 wordtune.com
+127.0.0.1 www.wordtune.com
+127.0.0.1 paraphraser.io
+127.0.0.1 spinbot.com
+127.0.0.1 rytr.me
+127.0.0.1 jenni.ai
+127.0.0.1 sudowrite.com
+
+# --- AI Homework / Cheating Sites ---
+127.0.0.1 chegg.com
+127.0.0.1 www.chegg.com
+127.0.0.1 coursehero.com
+127.0.0.1 www.coursehero.com
+127.0.0.1 brainly.com
+127.0.0.1 www.brainly.com
+127.0.0.1 wolframalpha.com
+127.0.0.1 www.wolframalpha.com
+127.0.0.1 mathway.com
+127.0.0.1 www.mathway.com
+127.0.0.1 studyx.ai
+127.0.0.1 photomath.com
+
+# --- AI Image Generators ---
+127.0.0.1 midjourney.com
+127.0.0.1 www.midjourney.com
+127.0.0.1 leonardo.ai
+127.0.0.1 firefly.adobe.com
+127.0.0.1 stablediffusionweb.com
+
+# --- Gaming Sites ---
+127.0.0.1 poki.com
+127.0.0.1 www.poki.com
+127.0.0.1 crazygames.com
+127.0.0.1 www.crazygames.com
+127.0.0.1 friv.com
+127.0.0.1 miniclip.com
+127.0.0.1 www.miniclip.com
+127.0.0.1 y8.com
+127.0.0.1 roblox.com
+127.0.0.1 www.roblox.com
+127.0.0.1 addictinggames.com
+127.0.0.1 armorgames.com
+127.0.0.1 coolmathgames.com
+127.0.0.1 kongregate.com
+
+# --- Proxy / VPN Bypass ---
+127.0.0.1 croxyproxy.com
+127.0.0.1 proxysite.com
+127.0.0.1 4everproxy.com
+127.0.0.1 kproxy.com
+127.0.0.1 hidemyass.com
+127.0.0.1 ultrasurf.us
+127.0.0.1 anonymouse.org
+127.0.0.1 hide.me
+127.0.0.1 turbovpn.com
+# Added by Docker Desktop
+10.17.60.50 host.docker.internal
+10.17.60.50 gateway.docker.internal
+# To allow the same kube context to work on the host and the container:
+127.0.0.1 kubernetes.docker.internal
+# End of section
